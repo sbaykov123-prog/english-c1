@@ -1982,5 +1982,82 @@
     "note": "Often describes people, animals or clothing after rain or hardship. Compare dishevelled (untidy, especially hair) and shabby (worn or neglected).",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-stubble-20261201",
+    "term": "stubble",
+    "ipa": "/ˈstʌbəl/",
+    "ru": "щетина (на лице); стерня (остатки стеблей после уборки урожая)",
+    "deck": "Повседневные",
+    "definition": "Short, stiff hairs growing on a man's face after shaving, or the short stalks left in a field after crops have been cut.",
+    "examples": [
+      "A few days of stubble made him look older and more tired.",
+      "The fields were covered in golden stubble after the harvest."
+    ],
+    "note": "Usually uncountable. Three-day stubble = трёхдневная щетина; a stubbly chin = подбородок, покрытый щетиной.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-endorse-20261201",
+    "term": "endorse",
+    "ipa": "/ɪnˈdɔːs/",
+    "ru": "поддерживать, одобрять; официально выражать поддержку; рекомендовать или рекламировать товар",
+    "deck": "Повседневные",
+    "definition": "To publicly or officially express support for a person, idea or proposal, or to recommend a product.",
+    "examples": [
+      "Several leading experts publicly endorsed the proposed reforms.",
+      "The committee refused to endorse the recommendations without further evidence."
+    ],
+    "note": "Common: endorse a proposal, endorse a candidate, fully endorse a decision. Endorsement = approval or support. In finance, endorse a cheque may mean to sign it for transfer.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "phrase-bundle-off-20261201",
+    "term": "to bundle off",
+    "ipa": "/tə ˌbʌndəl ˈɒf/",
+    "ru": "поспешно отправить, спровадить кого-либо куда-либо",
+    "deck": "Повседневные",
+    "definition": "To send someone somewhere quickly, often without giving them much choice or time to prepare.",
+    "examples": [
+      "When the scandal broke, the company bundled the executive off to its overseas office.",
+      "The children were bundled off to bed before the guests arrived."
+    ],
+    "note": "Pattern: bundle someone off to somewhere. Implies haste and sometimes coercion. Compare send someone off (neutral) and pack someone off (hasty, sometimes dismissive).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "bundle"
+  },
+  {
+    "id": "word-stunted-20261201",
+    "term": "stunted",
+    "ipa": "/ˈstʌntɪd/",
+    "ru": "низкорослый, чахлый; задержанный в развитии; не получивший полноценного развития",
+    "deck": "Повседневные",
+    "definition": "Prevented from growing or developing properly, often because of poor conditions or a lack of necessary resources.",
+    "examples": [
+      "Poor nutrition during childhood can lead to stunted growth.",
+      "Years of underinvestment have left the region with a stunted economy."
+    ],
+    "note": "Common: stunted growth, stunted development, stunted trees. Used both literally and figuratively.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "phrase-claim-a-victim-20261201",
+    "term": "to claim a victim",
+    "ipa": "/tə ˌkleɪm ə ˈvɪktɪm/",
+    "ru": "унести чью-либо жизнь; привести к гибели человека; повлечь человеческую жертву",
+    "deck": "Повседневные",
+    "definition": "To cause someone to die or become a casualty as a result of an accident, disaster, disease or violent event.",
+    "examples": [
+      "The storm claimed its first victim when a tree fell on a passing car.",
+      "The outbreak has already claimed several victims in the region."
+    ],
+    "note": "Common: claim its first victim, claim several victims; claim someone's life, claim lives are especially established collocations. Victim can also refer to a survivor depending on context.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "claim"
   }
 ]
