@@ -2059,5 +2059,21 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "claim"
+  },
+  {
+    "id": "phrase-shoulder-of-the-hill-20261201",
+    "term": "the shoulder of the hill",
+    "ipa": "/ðə ˈʃəʊldə əv ðə hɪl/",
+    "ru": "плечо холма; выступ или перегиб склона холма; пологая часть склона, переходящая в более крутой спуск",
+    "deck": "Повседневные",
+    "definition": "A rounded or projecting part of a hill, often where the upper slope changes into a steeper descent.",
+    "examples": [
+      "A small village lay just beyond the shoulder of the hill.",
+      "We followed the narrow path around the shoulder of the hill before descending into the valley."
+    ],
+    "note": "Topographic, descriptive use of shoulder, not an idiom. Compare the foot of the hill (подножие), the summit of the hill (вершина), and the slope of the hill (склон).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "shoulder"
   }
 ]
