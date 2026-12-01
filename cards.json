@@ -1907,5 +1907,35 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "sputter"
+  },
+  {
+    "id": "word-pelt-noun-20261201",
+    "term": "pelt (noun)",
+    "ipa": "/pelt/",
+    "ru": "шкура, мех животного",
+    "deck": "Повседневные",
+    "definition": "The skin of an animal with its fur or hair still attached.",
+    "examples": [
+      "The hunter wore a thick wolf pelt to protect himself from the cold.",
+      "The trader displayed several animal pelts at the market."
+    ],
+    "note": "A countable noun: a pelt, two pelts. Also in the expression at full pelt (at full speed), which has a separate idiomatic meaning.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-pelt-verb-20261201",
+    "term": "pelt (verb)",
+    "ipa": "/pelt/",
+    "ru": "забрасывать предметами; обрушиваться, барабанить (о дожде, граде)",
+    "deck": "Повседневные",
+    "definition": "To throw things repeatedly and forcefully at someone or something, or to strike something continuously, especially with rain or hail.",
+    "examples": [
+      "The protesters pelted the building with stones.",
+      "Heavy rain pelted against the windows all night."
+    ],
+    "note": "Common: pelt someone/something with stones; rain or hail pelts against something. BrE pelt down = rain very heavily.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
