@@ -1937,5 +1937,50 @@
     "note": "Common: pelt someone/something with stones; rain or hail pelts against something. BrE pelt down = rain very heavily.",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-incidentally-20261201",
+    "term": "incidentally",
+    "ipa": "/ˌɪnsɪˈdentəli/",
+    "ru": "кстати, между прочим; попутно, второстепенным образом",
+    "deck": "Повседневные",
+    "definition": "Used to introduce additional information that is not the main subject of a conversation, or to describe something that happens as a minor part of another activity.",
+    "examples": [
+      "Incidentally, have you heard anything about the new job vacancy?",
+      "The reforms are intended to reduce costs and, incidentally, improve transparency."
+    ],
+    "note": "At the start of a sentence, incidentally is generally followed by a comma. More formal than by the way; also means as a secondary consequence.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-penknife-20261201",
+    "term": "penknife",
+    "ipa": "/ˈpennaɪf/",
+    "ru": "перочинный нож; небольшой складной карманный нож",
+    "deck": "Повседневные",
+    "definition": "A small folding knife with one or more blades that can be carried in a pocket.",
+    "examples": [
+      "He took a penknife out of his pocket and carefully opened the package.",
+      "My grandfather always carried a small penknife for everyday tasks."
+    ],
+    "note": "Chiefly British English; pocketknife is common in American English. Historically used to sharpen quill pens.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-bedraggled-20261201",
+    "term": "bedraggled",
+    "ipa": "/bɪˈdræɡəld/",
+    "ru": "промокший и растрёпанный; потрёпанный, жалкий на вид",
+    "deck": "Повседневные",
+    "definition": "Looking untidy, dirty or exhausted, especially because of rain, mud or difficult conditions.",
+    "examples": [
+      "The hikers arrived at the campsite looking cold, wet and bedraggled.",
+      "A bedraggled stray cat was sheltering under a parked car."
+    ],
+    "note": "Often describes people, animals or clothing after rain or hardship. Compare dishevelled (untidy, especially hair) and shabby (worn or neglected).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
