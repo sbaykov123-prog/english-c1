@@ -2075,5 +2075,68 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "shoulder"
+  },
+  {
+    "id": "word-necessitate-20261202",
+    "term": "necessitate",
+    "ipa": "/nəˈsesɪteɪt/",
+    "ru": "делать необходимым; требовать чего-либо; обусловливать необходимость",
+    "deck": "Работа и переговоры",
+    "definition": "To make something necessary, especially as a result of particular circumstances or conditions.",
+    "examples": [
+      "The discovery of serious flaws necessitated a complete revision of the draft legislation.",
+      "The unexpected increase in costs may necessitate further budget cuts."
+    ],
+    "note": "Formal, common in legal, business and academic English. Patterns: necessitate a change, necessitate further action, necessitate doing something. Say necessitate a review, not necessitate to review.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "phrase-foot-of-the-hill-20261202",
+    "term": "the foot of the hill",
+    "ipa": "/ðə ˌfʊt əv ðə ˈhɪl/",
+    "ru": "подножие холма",
+    "deck": "Повседневные",
+    "definition": "The lowest part of a hill, where its slope meets the surrounding ground.",
+    "examples": [
+      "A small cottage stood at the foot of the hill, surrounded by ancient oak trees.",
+      "We left our bicycles at the foot of the hill and continued on foot."
+    ],
+    "note": "Common geographical expression, often at the foot of the hill. Also at the foot of the mountain.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "foot"
+  },
+  {
+    "id": "phrase-summit-of-the-hill-20261202",
+    "term": "the summit of the hill",
+    "ipa": "/ðə ˈsʌmɪt əv ðə hɪl/",
+    "ru": "вершина холма, самая высокая точка холма",
+    "deck": "Повседневные",
+    "definition": "The highest point of a hill, from which the surrounding landscape can often be seen.",
+    "examples": [
+      "From the summit of the hill, we could see the entire valley stretching towards the coast.",
+      "It took us nearly an hour to reach the summit of the hill."
+    ],
+    "note": "Summit is somewhat more formal than top and particularly common for mountains. To reach the summit = достичь вершины.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "summit"
+  },
+  {
+    "id": "phrase-slope-of-the-hill-20261202",
+    "term": "the slope of the hill",
+    "ipa": "/ðə ˈsləʊp əv ðə hɪl/",
+    "ru": "склон холма; наклонная поверхность холма",
+    "deck": "Повседневные",
+    "definition": "The sloping surface of a hill, extending between its lower and higher parts.",
+    "examples": [
+      "Wildflowers covered the southern slope of the hill.",
+      "The path became increasingly steep as we climbed the slope of the hill."
+    ],
+    "note": "Common collocations: a steep slope (крутой склон), a gentle slope (пологий склон), a wooded slope (лесистый склон).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "slope"
   }
 ]
