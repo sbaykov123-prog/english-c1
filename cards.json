@@ -2138,5 +2138,20 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "slope"
+  },
+  {
+    "id": "word-wallow-verb-20261203",
+    "term": "wallow (verb)",
+    "ipa": "/ˈwɒləʊ/",
+    "ru": "валяться, барахтаться (в грязи или воде); упиваться чем-либо, погружаться в неприятные переживания",
+    "deck": "Повседневные",
+    "definition": "To roll about or lie in water, mud or another substance, or to spend too much time enjoying or dwelling on a particular emotion or state.",
+    "examples": [
+      "The pigs were wallowing in the mud to keep themselves cool.",
+      "Instead of wallowing in self-pity, she decided to take action and change her life."
+    ],
+    "note": "Usually wallow in something: wallow in self-pity, misery, nostalgia or luxury; wallow in mud. Figurative use often disapproves of excessive dwelling on emotions. As a noun, a wallow is a muddy pool or hollow used by animals.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
