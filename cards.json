@@ -2153,5 +2153,20 @@
     "note": "Usually wallow in something: wallow in self-pity, misery, nostalgia or luxury; wallow in mud. Figurative use often disapproves of excessive dwelling on emotions. As a noun, a wallow is a muddy pool or hollow used by animals.",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-foresight-noun-20261204",
+    "term": "foresight (noun)",
+    "ipa": "/ˈfɔːsaɪt/",
+    "ru": "предусмотрительность, дальновидность; способность предвидеть будущие события и их последствия",
+    "deck": "Работа и переговоры",
+    "definition": "The ability to anticipate what is likely to happen in the future and make sensible decisions or preparations in advance.",
+    "examples": [
+      "She had the foresight to invest in new technologies before they became widely adopted.",
+      "The government's lack of foresight resulted in serious problems that could have been avoided."
+    ],
+    "note": "Uncountable noun. Common: have the foresight to do something, show considerable foresight, a lack of foresight, strategic foresight. Compare foresight (planning ahead), hindsight (understanding after the event), insight (deep understanding).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
