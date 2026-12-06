@@ -2168,5 +2168,20 @@
     "note": "Uncountable noun. Common: have the foresight to do something, show considerable foresight, a lack of foresight, strategic foresight. Compare foresight (planning ahead), hindsight (understanding after the event), insight (deep understanding).",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-glade-noun-20261206",
+    "term": "glade (noun)",
+    "ipa": "/ɡleɪd/",
+    "ru": "лесная поляна, прогалина; открытый участок среди деревьев",
+    "deck": "Повседневные",
+    "definition": "An open area of grass or low vegetation in a forest or wood, surrounded by trees.",
+    "examples": [
+      "We stumbled upon a beautiful glade hidden deep in the forest.",
+      "Sunlight filtered through the trees, illuminating a small glade covered in wildflowers."
+    ],
+    "note": "Countable: a glade, several glades. Common: a forest glade, a sunlit glade, a secluded glade, a woodland glade. Compare clearing (a more neutral term for an open area in a forest) and meadow (a grassy field, not necessarily surrounded by trees).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
