@@ -2183,5 +2183,50 @@
     "note": "Countable: a glade, several glades. Common: a forest glade, a sunlit glade, a secluded glade, a woodland glade. Compare clearing (a more neutral term for an open area in a forest) and meadow (a grassy field, not necessarily surrounded by trees).",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-quarry-noun-excavation-20261206",
+    "term": "quarry (noun: excavation)",
+    "ipa": "/ˈkwɒri/",
+    "ru": "карьер, каменоломня",
+    "deck": "Повседневные",
+    "definition": "A large open hole or excavation in the ground from which stone, sand or other minerals are extracted.",
+    "examples": [
+      "The abandoned quarry was gradually filled with rainwater and became a lake.",
+      "Limestone from the nearby quarry was used to construct the cathedral."
+    ],
+    "note": "Countable: a quarry, several quarries. Typical: a limestone quarry; an abandoned quarry. Different from quarry meaning an animal or person being hunted.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-quarry-noun-prey-20261206",
+    "term": "quarry (noun: prey)",
+    "ipa": "/ˈkwɒri/",
+    "ru": "добыча; преследуемая цель, разыскиваемый человек",
+    "deck": "Повседневные",
+    "definition": "An animal or person that is being hunted, pursued or searched for.",
+    "examples": [
+      "The eagle circled high above the valley, searching for its quarry.",
+      "After months of investigation, the detective finally tracked down his quarry."
+    ],
+    "note": "Often used in hunting descriptions, detective stories and fiction; frequently uncountable in the general sense. Unlike prey, quarry can also refer to a person being pursued. Collocation: pursue one's quarry.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "word-quarry-verb-20261206",
+    "term": "quarry (verb)",
+    "ipa": "/ˈkwɒri/",
+    "ru": "добывать камень или другие материалы в карьере",
+    "deck": "Повседневные",
+    "definition": "To extract stone or other materials from the ground, especially from an open excavation.",
+    "examples": [
+      "The company has been quarrying granite in the region for decades.",
+      "The stone used to build the bridge was quarried locally."
+    ],
+    "note": "Usually transitive: quarry stone, quarry granite, quarry limestone. Past: quarried; -ing: quarrying. Related noun: a quarry (карьер).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
