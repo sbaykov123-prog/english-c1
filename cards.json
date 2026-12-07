@@ -2228,5 +2228,36 @@
     "note": "Usually transitive: quarry stone, quarry granite, quarry limestone. Past: quarried; -ing: quarrying. Related noun: a quarry (карьер).",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-hairpin-noun-20261207",
+    "term": "hairpin (noun)",
+    "ipa": "/ˈheəpɪn/",
+    "ru": "шпилька для волос",
+    "deck": "Повседневные",
+    "definition": "A small, thin piece of metal or plastic used to hold hair in place.",
+    "examples": [
+      "She secured her hair in a bun with a few hairpins.",
+      "She used a hairpin to keep the loose strands of hair in place."
+    ],
+    "note": "Countable noun. Usually a U-shaped metal or plastic pin for holding hair in place. Compare hair clip and bobby pin.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
+  },
+  {
+    "id": "phrase-hairpin-bend-20261207",
+    "term": "hairpin bend",
+    "ipa": "/ˈheəpɪn bend/",
+    "ru": "крутой поворот дороги, часто почти на 180°",
+    "deck": "Повседневные",
+    "definition": "A very sharp bend in a road, especially one that makes the road turn almost completely back on itself.",
+    "examples": [
+      "The mountain road was full of dangerous hairpin bends.",
+      "The driver slowed down to negotiate a narrow hairpin bend."
+    ],
+    "note": "BrE hairpin bend; AmE often hairpin turn. Common: a series of hairpin bends, negotiate a hairpin bend. Hairpin alone usually means a hair accessory.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "hairpin"
   }
 ]
