@@ -2259,5 +2259,21 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "hairpin"
+  },
+  {
+    "id": "phrase-run-rings-round-someone-20261207",
+    "term": "to run rings round someone",
+    "ipa": "/tə rʌn rɪŋz raʊnd ˈsʌmwʌn/",
+    "ru": "легко превзойти кого-либо; дать сто очков вперёд; с лёгкостью обойти или перехитрить",
+    "deck": "Повседневные",
+    "definition": "To outperform or outwit someone very easily, especially by being much more skilled, intelligent or capable.",
+    "examples": [
+      "Despite being much younger, she could run rings round her more experienced colleagues.",
+      "The new lawyer ran rings round the opposing counsel during the negotiations."
+    ],
+    "note": "BrE run rings round someone; AmE run rings around someone. Make rings round someone is a less common, older variant. Compare outclass someone (greatly surpass) and outwit someone (defeat by cleverness).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "rings"
   }
 ]
