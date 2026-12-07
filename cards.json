@@ -2291,5 +2291,20 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "blade"
+  },
+  {
+    "id": "word-disconcerting-adjective-20261207",
+    "term": "disconcerting (adjective)",
+    "ipa": "/ˌdɪskənˈsɜːtɪŋ/",
+    "ru": "обескураживающий, сбивающий с толку, вызывающий замешательство или беспокойство",
+    "deck": "Повседневные",
+    "definition": "Making someone feel uneasy, confused or uncertain, especially because something is unexpected or difficult to understand.",
+    "examples": [
+      "It was disconcerting to discover that several important documents had gone missing.",
+      "There was something disconcerting about the way he smiled without answering the question."
+    ],
+    "note": "Describes an experience or behaviour that causes unease or uncertainty. Common: a disconcerting experience, a disconcerting silence, a disconcerting discovery; find something disconcerting. Compare disturbing (more alarming), unsettling (uneasy), perplexing (puzzling). Disconcerting = causing unease; disconcerted = feeling it.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
