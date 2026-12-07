@@ -2275,5 +2275,21 @@
     "source": "chatgpt-confirmed",
     "initialStatus": "новая",
     "keyHint": "rings"
+  },
+  {
+    "id": "phrase-a-blade-of-grass-20261207",
+    "term": "a blade of grass",
+    "ipa": "/ə ˌbleɪd əv ˈɡrɑːs/",
+    "ru": "травинка; отдельный узкий лист или стебелёк травы",
+    "deck": "Повседневные",
+    "definition": "A single, long, narrow leaf of grass, especially one growing in a lawn, field or meadow.",
+    "examples": [
+      "Every blade of grass was covered in tiny drops of morning dew.",
+      "Not a single blade of grass could be seen beneath the thick blanket of snow."
+    ],
+    "note": "Blade here means a long, narrow plant leaf rather than a knife blade. Common: every blade of grass, not a single blade of grass, a blade of grass covered in dew. Grass is usually uncountable; a blade of grass identifies one leaf. Compare a clump of grass (a tuft).",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая",
+    "keyHint": "blade"
   }
 ]
