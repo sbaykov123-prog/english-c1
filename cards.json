@@ -2306,5 +2306,20 @@
     "note": "Describes an experience or behaviour that causes unease or uncertainty. Common: a disconcerting experience, a disconcerting silence, a disconcerting discovery; find something disconcerting. Compare disturbing (more alarming), unsettling (uneasy), perplexing (puzzling). Disconcerting = causing unease; disconcerted = feeling it.",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-uncongenial-adjective-20261208",
+    "term": "uncongenial (adjective)",
+    "ipa": "/ˌʌnkənˈdʒiːniəl/",
+    "ru": "неприятный, не по душе; неподходящий, несовместимый с чьими-либо вкусами, характером или предпочтениями",
+    "deck": "Повседневные",
+    "definition": "Unpleasant or unsuitable for someone because it does not match their personality, interests or preferences.",
+    "examples": [
+      "He found the hostile atmosphere at work deeply uncongenial and began looking for another job.",
+      "She was forced to spend several months in an uncongenial environment that offered little opportunity for personal growth."
+    ],
+    "note": "Relatively rare, formal word emphasizing poor fit with someone's character or preferences. Common: an uncongenial atmosphere, uncongenial working conditions, an uncongenial environment, uncongenial company. Pattern: uncongenial to someone. Compare congenial (pleasant and suitable), unpleasant, incompatible and inhospitable.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
