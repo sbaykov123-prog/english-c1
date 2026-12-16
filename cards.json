@@ -2321,5 +2321,20 @@
     "note": "Relatively rare, formal word emphasizing poor fit with someone's character or preferences. Common: an uncongenial atmosphere, uncongenial working conditions, an uncongenial environment, uncongenial company. Pattern: uncongenial to someone. Compare congenial (pleasant and suitable), unpleasant, incompatible and inhospitable.",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-flagstaff-noun-20261216",
+    "term": "flagstaff (noun)",
+    "ipa": "/ˈflæɡstɑːf/",
+    "ru": "флагшток; шест или мачта, на которой поднимают флаг",
+    "deck": "Повседневные",
+    "definition": "A tall pole on which a flag is raised or displayed, especially outside a building or on a ship.",
+    "examples": [
+      "The national flag was flying at half-mast on the flagstaff outside the government building.",
+      "The sailors raised the flag on the ship's flagstaff as it entered the harbour."
+    ],
+    "note": "Countable noun, plural flagstaffs. Common: a wooden flagstaff, raise a flag on a flagstaff, a flagstaff at the stern. Compare flagpole (more common in everyday speech) and mast (a ship's mast). Flagstaff is also the name of a city in Arizona.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
