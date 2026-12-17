@@ -2336,5 +2336,20 @@
     "note": "Countable noun, plural flagstaffs. Common: a wooden flagstaff, raise a flag on a flagstaff, a flagstaff at the stern. Compare flagpole (more common in everyday speech) and mast (a ship's mast). Flagstaff is also the name of a city in Arizona.",
     "source": "chatgpt-confirmed",
     "initialStatus": "новая"
+  },
+  {
+    "id": "word-dog-tired-adjective-20261217",
+    "term": "dog-tired (adjective)",
+    "ipa": "/ˌdɒɡ ˈtaɪəd/",
+    "ru": "смертельно уставший; измотанный; валящийся с ног от усталости",
+    "deck": "Повседневные",
+    "definition": "Extremely tired, especially after physical exertion, a long day or a period of intense activity.",
+    "examples": [
+      "After working for twelve hours straight, I was dog-tired and went straight to bed.",
+      "We arrived at the hotel dog-tired after hiking through the mountains all day."
+    ],
+    "note": "Informal, especially BrE. Often be, feel or look dog-tired. Compare exhausted (neutral), worn out (informal), and knackered (very informal BrE). Use exhausted in formal writing.",
+    "source": "chatgpt-confirmed",
+    "initialStatus": "новая"
   }
 ]
